@@ -132,6 +132,9 @@
   align-items: center;
   margin-bottom: 12px;
 }
+.eam-agw-card-top > div {
+  min-width: 0;
+}
 .eam-agw-icon {
   width: 53px;
   height: 53px;
@@ -153,9 +156,11 @@
 .eam-agw .eam-agw-card h3 {
   color: var(--rust) !important;
   font-family: Georgia, "Times New Roman", serif !important;
-  font-size: 25px !important;
+  font-size: clamp(21px, 2.1vw, 24px) !important;
   font-weight: 700 !important;
   line-height: 1.2 !important;
+  overflow-wrap: break-word;
+  hyphens: manual;
   letter-spacing: normal !important;
   text-transform: none !important;
   margin: 0 0 3px !important;
@@ -275,7 +280,7 @@
       <div class="eam-agw-card-top">
         <div class="eam-agw-icon blue"><i class="fa-solid fa-person-walking" aria-hidden="true"></i></div>
         <div>
-          <h3>Gebetsspaziergänge</h3>
+          <h3>Gebets&shy;spaziergänge</h3>
           <div class="eam-agw-card-date">Samstag, 16. Januar · Vormittag</div>
         </div>
       </div>
