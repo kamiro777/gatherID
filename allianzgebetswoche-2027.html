@@ -1,0 +1,454 @@
+<style>
+/* ALLIANZGEBETSWOCHE 2027 – UNTERSEITE · Evangelische Allianz München */
+.eam-page {
+  --rust: #bd6044;
+  --olive: #85895e;
+  --blue: #5684a7;
+  --ink: #303744;
+  --cream: #faf8f1;
+  max-width: 1100px;
+  margin: 25px auto;
+  color: var(--ink);
+  font-family: inherit;
+  box-sizing: border-box;
+}
+.eam-page * {
+  box-sizing: border-box;
+}
+/* TITELBEREICH */
+.eam-hero {
+  position: relative;
+  min-height: 340px;
+  display: flex;
+  align-items: center;
+  padding: 38px;
+  border-radius: 12px;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(250,248,241,.98) 0%, rgba(250,248,241,.91) 38%, rgba(250,248,241,.12) 100%),
+    url("https://ea-muenchen.de/wp-content/uploads/2026/12/6FF05BF5-4D98-4AC6-B40D-2008F9729050.png") center/cover no-repeat;
+}
+.eam-hero-content {
+  position: relative;
+  max-width: 570px;
+}
+.eam-hero-date {
+  color: var(--olive);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+.eam-page .eam-hero-title {
+  color: var(--rust) !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(38px, 5vw, 58px) !important;
+  font-weight: 700 !important;
+  line-height: 1.05 !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  margin: 0 0 13px !important;
+  padding: 0 !important;
+}
+.eam-hero-subtitle {
+  color: var(--olive);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.eam-hero-motto {
+  font-size: 17px;
+  margin-top: 12px;
+}
+/* EINLEITUNG */
+.eam-intro {
+  max-width: 850px;
+  margin: 30px auto 35px;
+  padding: 0 15px;
+  text-align: center;
+  font-size: 17px;
+  line-height: 1.7;
+}
+/* SPRUNG-LINKS */
+.eam-jumpnav {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 25px 0 35px;
+}
+.eam-jumpnav a {
+  display: block;
+  padding: 14px 10px;
+  text-align: center;
+  border-radius: 30px;
+  background: #f0eee3;
+  color: #656c3d !important;
+  text-decoration: none !important;
+  font-weight: 700;
+  transition: background .2s;
+}
+.eam-jumpnav a:hover {
+  background: #e4e0ce;
+}
+/* PROGRAMMBEREICHE */
+.eam-section {
+  margin: 28px 0;
+  padding: 24px;
+  border: 1px solid #e6e1d3;
+  border-radius: 12px;
+  background: var(--cream);
+  scroll-margin-top: 120px;
+}
+.eam-section.walks {
+  background: #f2f6f7;
+}
+.eam-section.zoom {
+  background: #fbf3ee;
+}
+.eam-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-bottom: 12px;
+}
+.eam-section-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 26px;
+  flex-shrink: 0;
+}
+.eam-section-icon i {
+  color: #fff !important;
+  line-height: 1;
+}
+.eam-section-icon.olive { background: var(--olive); }
+.eam-section-icon.blue { background: var(--blue); }
+.eam-section-icon.rust { background: var(--rust); }
+.eam-page .eam-section h2 {
+  color: var(--rust) !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(25px, 3vw, 32px) !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  margin: 0 0 4px !important;
+  padding: 0 !important;
+}
+.eam-section-subtitle {
+  color: var(--olive);
+  font-size: 15px;
+  font-weight: 700;
+}
+.eam-section-intro {
+  margin: 12px 0 20px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+/* AUFKLAPPBARE TERMINE */
+.eam-accordion {
+  margin-top: 10px;
+}
+.eam-accordion details {
+  margin: 9px 0;
+  border: 1px solid #e3ddcf;
+  border-radius: 8px;
+  background: #fffefa;
+  overflow: hidden;
+}
+.eam-accordion summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 17px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 15px;
+}
+.eam-accordion summary::-webkit-details-marker {
+  display: none;
+}
+.eam-accordion summary::after {
+  content: "+";
+  color: var(--olive);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.eam-accordion details[open] > summary::after {
+  content: "−";
+}
+.eam-accordion summary:hover {
+  background: #f7f4eb;
+}
+.eam-detail {
+  padding: 5px 18px 18px;
+  border-top: 1px solid #eee8dc;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.eam-detail p {
+  margin: 9px 0;
+}
+.eam-detail strong {
+  color: var(--olive);
+}
+.eam-detail a {
+  color: var(--rust);
+  font-weight: 700;
+}
+/* GEMEINDE-LISTE */
+.eam-community details {
+  border-color: #dce5e8;
+}
+.eam-community summary {
+  background: #f8fbfc;
+}
+.eam-community details[open] > summary {
+  background: #e8f0f3;
+}
+.eam-community .eam-detail {
+  background: #fff;
+}
+/* ZOOM-BEREICH */
+.eam-zoom-box {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 25px;
+  align-items: center;
+  margin-top: 20px;
+  padding: 20px;
+  background: #fffefa;
+  border-radius: 9px;
+}
+.eam-zoom-box p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.eam-zoom-button {
+  display: inline-block;
+  background: var(--rust);
+  color: #fff !important;
+  text-decoration: none !important;
+  padding: 14px 23px;
+  border-radius: 6px;
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+  transition: background .2s;
+}
+.eam-zoom-button:hover {
+  background: #99472f;
+}
+.eam-zoom-button.is-disabled,
+.eam-zoom-button.is-disabled:hover {
+  background: #c9b5ab;
+  cursor: default;
+}
+.eam-zoom-info {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #696960;
+  line-height: 1.6;
+}
+/* ABSCHLUSS */
+.eam-footer-note {
+  text-align: center;
+  color: #77766d;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 28px 10px;
+}
+/* SMARTPHONE */
+@media (max-width: 700px) {
+  .eam-hero {
+    min-height: 300px;
+    padding: 23px;
+    background:
+      linear-gradient(90deg, rgba(250,248,241,.96) 0%, rgba(250,248,241,.82) 60%, rgba(250,248,241,.2) 100%),
+      url("https://ea-muenchen.de/wp-content/uploads/2026/12/6FF05BF5-4D98-4AC6-B40D-2008F9729050.png") center/cover no-repeat;
+  }
+  .eam-page .eam-hero-title {
+    font-size: 39px !important;
+  }
+  .eam-hero-subtitle {
+    font-size: 16px;
+  }
+  .eam-jumpnav {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .eam-section {
+    padding: 17px;
+    margin: 20px 0;
+    scroll-margin-top: 90px;
+  }
+  .eam-section-heading {
+    gap: 12px;
+  }
+  .eam-section-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 21px;
+  }
+  .eam-page .eam-section h2 {
+    font-size: 25px !important;
+  }
+  .eam-accordion summary {
+    padding: 13px;
+    font-size: 14px;
+  }
+  .eam-detail {
+    padding: 5px 13px 15px;
+  }
+  .eam-zoom-box {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 16px;
+  }
+  .eam-zoom-button {
+    white-space: normal;
+    width: 100%;
+  }
+}
+</style>
+<div class="eam-page">
+  <!-- TITELBEREICH -->
+  <div class="eam-hero">
+    <div class="eam-hero-content">
+      <div class="eam-hero-date">10.–17. JANUAR 2027</div>
+      <h2 class="eam-hero-title">Mutig in die Zukunft</h2>
+      <div class="eam-hero-subtitle">ALLIANZGEBETSWOCHE 2027</div>
+      <div class="eam-hero-motto">Gemeinsam beten. Gemeinsam Hoffnung leben.</div>
+    </div>
+  </div>
+  <!-- EINLEITUNG -->
+  <div class="eam-intro">
+    <p>Die Allianzgebetswoche 2027 lädt dazu ein, gemeinsam Gott zu begegnen, für unsere Stadt zu beten und Hoffnung miteinander zu teilen.</p>
+    <p>Hier findest du alle Termine, Orte und Möglichkeiten, dich zu beteiligen. Wir freuen uns auf dich!</p>
+  </div>
+  <!-- SPRUNG-LINKS -->
+  <div class="eam-jumpnav">
+    <a href="#gebetsabende">Gebetsabende ↓</a>
+    <a href="#spaziergaenge">Gebetsspaziergänge ↓</a>
+    <a href="#zoom-gebete">Zoom-Gebete ↓</a>
+  </div>
+  <!-- 1. GEBETSABENDE -->
+  <section class="eam-section" id="gebetsabende">
+    <div class="eam-section-heading">
+      <div class="eam-section-icon olive"><i class="fa-solid fa-hands-praying" aria-hidden="true"></i></div>
+      <div>
+        <h2>Gebetsabende</h2>
+        <div class="eam-section-subtitle">Montag – Freitag · jeweils 19:00 Uhr</div>
+      </div>
+    </div>
+    <p class="eam-section-intro">Fünf Abende, fünf Orte und eine gemeinsame Gebetswoche. Wir kommen zusammen, um miteinander zu beten und Hoffnung zu teilen. Klicke auf einen Termin, um weitere Informationen zu erhalten.</p>
+    <div class="eam-accordion">
+      <!-- MONTAG -->
+      <details>
+        <summary>Montag, 11. Januar 2027 – Freiheitshalle (mit Revival Nights)</summary>
+        <div class="eam-detail">
+          <p><strong>Beginn:</strong> 19:00 Uhr</p>
+          <p><strong>Veranstaltungsort:</strong> Freiheitshalle, München</p>
+          <p><strong>Besonderheit:</strong> Gemeinsamer Gebetsabend mit Revival Nights.</p>
+          <p><strong>Adresse und weitere Hinweise:</strong> Weitere Informationen folgen.</p>
+        </div>
+      </details>
+      <!-- DIENSTAG -->
+      <details>
+        <summary>Dienstag, 12. Januar 2027 – Gebetshaus München</summary>
+        <div class="eam-detail">
+          <p><strong>Beginn:</strong> 19:00 Uhr</p>
+          <p><strong>Veranstaltungsort:</strong> Gebetshaus München</p>
+          <p><strong>Adresse und weitere Hinweise:</strong> Weitere Informationen folgen.</p>
+        </div>
+      </details>
+      <!-- MITTWOCH -->
+      <details>
+        <summary>Mittwoch, 13. Januar 2027 – CVJM München</summary>
+        <div class="eam-detail">
+          <p><strong>Beginn:</strong> 19:00 Uhr</p>
+          <p><strong>Veranstaltungsort:</strong> CVJM München</p>
+          <p><strong>Adresse und weitere Hinweise:</strong> Weitere Informationen folgen.</p>
+        </div>
+      </details>
+      <!-- DONNERSTAG -->
+      <details>
+        <summary>Donnerstag, 14. Januar 2027 – ICF Home</summary>
+        <div class="eam-detail">
+          <p><strong>Beginn:</strong> 19:00 Uhr</p>
+          <p><strong>Veranstaltungsort:</strong> ICF Home</p>
+          <p><strong>Adresse und weitere Hinweise:</strong> Weitere Informationen folgen.</p>
+        </div>
+      </details>
+      <!-- FREITAG -->
+      <details>
+        <summary>Freitag, 15. Januar 2027 – Evangeliumszentrum</summary>
+        <div class="eam-detail">
+          <p><strong>Beginn:</strong> 19:00 Uhr</p>
+          <p><strong>Veranstaltungsort:</strong> Evangeliumszentrum</p>
+          <p><strong>Adresse und weitere Hinweise:</strong> Weitere Informationen folgen.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+  <!-- 2. GEBETSSPAZIERGÄNGE -->
+  <section class="eam-section walks" id="spaziergaenge">
+    <div class="eam-section-heading">
+      <div class="eam-section-icon blue"><i class="fa-solid fa-person-walking" aria-hidden="true"></i></div>
+      <div>
+        <h2>Gebetsspaziergänge</h2>
+        <div class="eam-section-subtitle">Samstag, 16. Januar 2027 · Vormittag</div>
+      </div>
+    </div>
+    <p class="eam-section-intro">Gemeinsam betend durch München gehen, unsere Stadt und ihre Menschen in den Blick nehmen und Anliegen vor Gott bringen. Hier findest du die teilnehmenden Gemeinden und ihre jeweiligen Treffpunkte.</p>
+    <div class="eam-accordion eam-community">
+      <!-- VORLAGE FÜR EINE GEMEINDE: den ganzen <details>-Block kopieren, wenn eine neue Gemeinde hinzukommt -->
+      <details>
+        <summary>Teilnehmende Gemeinde – Informationen folgen</summary>
+        <div class="eam-detail">
+          <p><strong>Gemeinde:</strong> Name der Gemeinde ergänzen</p>
+          <p><strong>Treffpunkt:</strong> Adresse und Treffpunkt ergänzen</p>
+          <p><strong>Uhrzeit:</strong> Wird noch bekannt gegeben</p>
+          <p><strong>Ansprechpartner:</strong> Name und Kontakt ergänzen</p>
+          <p><strong>Route und weitere Informationen:</strong> Beschreibung des Spaziergangs ergänzen</p>
+        </div>
+      </details>
+    </div>
+    <p class="eam-zoom-info">Weitere teilnehmende Gemeinden und Informationen werden hier laufend ergänzt.</p>
+  </section>
+  <!-- 3. ZOOM-GEBETE -->
+  <section class="eam-section zoom" id="zoom-gebete">
+    <div class="eam-section-heading">
+      <div class="eam-section-icon rust"><i class="fa-solid fa-video" aria-hidden="true"></i></div>
+      <div>
+        <h2>Zoom-Gebete</h2>
+        <div class="eam-section-subtitle">Montag – Freitag · jeweils 09:00 Uhr · Online</div>
+      </div>
+    </div>
+    <p class="eam-section-intro">Gemeinsam online in den Tag starten, miteinander beten und die Anliegen unserer Stadt vor Gott bringen. Sei dabei – ganz einfach von zu Hause aus.</p>
+    <div class="eam-zoom-box">
+      <div>
+        <p><strong>Gemeinsam beten – auch online!</strong></p>
+        <p style="margin-top:8px;">Über den folgenden Button kannst du direkt am Zoom-Gebet teilnehmen.</p>
+      </div>
+      <!-- SOBALD DER ZOOM-LINK DA IST: die <span>-Zeile unten löschen und diese Zeile verwenden:
+      <a class="eam-zoom-button" href="https://zoom.us/j/HIER-MEETING-ID" target="_blank" rel="noopener">🎥 Am Zoom-Gebet teilnehmen →</a>
+      -->
+      <span class="eam-zoom-button is-disabled">🎥 Zoom-Link folgt in Kürze</span>
+    </div>
+    <div class="eam-zoom-info">Die Zugangsdaten werden rechtzeitig vor Beginn der Gebetswoche hier veröffentlicht.<br>Meeting-ID: folgt · Kenncode: folgt</div>
+  </section>
+  <!-- ABSCHLUSS -->
+  <div class="eam-footer-note">Änderungen im Programm sind möglich. Diese Seite wird laufend aktualisiert – schau gern wieder vorbei.<br><br>Gemeinsam beten. Gemeinsam Hoffnung leben.</div>
+</div>
