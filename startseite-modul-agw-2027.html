@@ -1,0 +1,302 @@
+<style>
+/* ALLIANZGEBETSWOCHE 2027 – STARTSEITENMODUL · Evangelische Allianz München */
+.eam-agw {
+  --rust: #bd6044;
+  --olive: #85895e;
+  --blue: #5684a7;
+  --ink: #303744;
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 28px;
+  background: #faf8f1;
+  border-radius: 12px;
+  color: var(--ink);
+  font-family: inherit;
+  box-sizing: border-box;
+}
+.eam-agw * {
+  box-sizing: border-box;
+}
+/* TITEL UND BILD */
+.eam-agw-hero {
+  display: grid;
+  grid-template-columns: 38% 1fr;
+  gap: 28px;
+  align-items: center;
+}
+.eam-agw-hero img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.eam-agw-date {
+  color: var(--olive);
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+}
+.eam-agw .eam-agw-title {
+  color: var(--rust) !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(30px, 4vw, 43px) !important;
+  font-weight: 700 !important;
+  line-height: 1.1 !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  margin: 7px 0 !important;
+  padding: 0 !important;
+}
+.eam-agw-subtitle {
+  color: var(--olive);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+.eam-agw-motto {
+  margin-top: 9px;
+  font-size: 16px;
+}
+/* AUFTAKT-HINWEIS (Farben wie im Flyer) */
+.eam-agw-kickoff {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-top: 25px;
+  padding: 14px 18px;
+  background: #fbe8bd;
+  border: 2px solid #ecc067;
+  border-radius: 9px;
+  color: var(--ink) !important;
+  text-decoration: none !important;
+  transition: background .2s;
+}
+.eam-agw-kickoff:hover {
+  background: #f8e0a6;
+}
+.eam-agw-badge {
+  display: inline-block;
+  background: #e3a43a;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 4px 14px 4px 14px;
+  transform: rotate(-2deg);
+}
+.eam-agw-kickoff-text {
+  font-size: 15px;
+  font-weight: 700;
+}
+.eam-agw-time-pill {
+  display: inline-block;
+  background: #c9672f;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 5px 13px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+/* PROGRAMMKACHELN */
+.eam-agw-program {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+.eam-agw-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid #e6e1d3;
+  border-radius: 9px;
+  background: #fffefa;
+  color: var(--ink) !important;
+  text-decoration: none !important;
+  transition: transform .2s, box-shadow .2s;
+}
+.eam-agw-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 18px rgba(0,0,0,.08);
+}
+.eam-agw-card-top {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.eam-agw-icon {
+  width: 53px;
+  height: 53px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 23px;
+  flex-shrink: 0;
+}
+.eam-agw-icon i {
+  color: #fff !important;
+  line-height: 1;
+}
+.eam-agw-icon.olive { background: var(--olive); }
+.eam-agw-icon.blue { background: var(--blue); }
+.eam-agw-icon.rust { background: var(--rust); }
+.eam-agw .eam-agw-card h3 {
+  color: var(--rust) !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 25px !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  margin: 0 0 3px !important;
+  padding: 0 !important;
+}
+.eam-agw-card-date {
+  color: var(--olive);
+  font-size: 14px;
+  font-weight: 700;
+}
+.eam-agw-card-description {
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 10px 0;
+  flex-grow: 1;
+}
+.eam-agw-link {
+  color: var(--rust);
+  font-size: 14px;
+  font-weight: 700;
+}
+/* BUTTON ZUR UNTERSEITE */
+.eam-agw-bottom {
+  text-align: center;
+  margin-top: 22px;
+}
+.eam-agw-bottom a {
+  display: inline-block;
+  background: var(--olive);
+  color: #fff !important;
+  text-decoration: none !important;
+  font-weight: 700;
+  padding: 11px 24px;
+  border-radius: 30px;
+  transition: background .2s;
+}
+.eam-agw-bottom a:hover {
+  background: var(--rust);
+}
+.eam-agw-note {
+  text-align: center;
+  color: #707070;
+  font-size: 12px;
+  margin-top: 12px;
+}
+/* TABLET */
+@media (max-width: 850px) {
+  .eam-agw-program {
+    grid-template-columns: 1fr 1fr;
+  }
+  .eam-agw-program .eam-agw-card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+/* SMARTPHONE */
+@media (max-width: 700px) {
+  .eam-agw {
+    padding: 17px;
+    margin: 20px auto;
+  }
+  .eam-agw-hero {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .eam-agw-hero img {
+    height: 170px;
+  }
+  .eam-agw-kickoff {
+    padding: 13px 14px;
+  }
+  .eam-agw-program {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .eam-agw-program .eam-agw-card:last-child {
+    grid-column: auto;
+  }
+  .eam-agw-card {
+    padding: 16px;
+  }
+  .eam-agw .eam-agw-card h3 {
+    font-size: 23px !important;
+  }
+}
+</style>
+<section class="eam-agw">
+  <!-- TITEL UND BILD -->
+  <div class="eam-agw-hero">
+    <img src="https://ea-muenchen.de/wp-content/uploads/2026/12/6FF05BF5-4D98-4AC6-B40D-2008F9729050.png" alt="Menschen gemeinsam unterwegs im Sonnenaufgang">
+    <div>
+      <div class="eam-agw-date">10.–17. JANUAR 2027</div>
+      <h2 class="eam-agw-title">Mutig in die Zukunft</h2>
+      <div class="eam-agw-subtitle">ALLIANZGEBETSWOCHE 2027</div>
+      <div class="eam-agw-motto">Gemeinsam beten. Gemeinsam Hoffnung leben.</div>
+    </div>
+  </div>
+  <!-- AUFTAKTABEND -->
+  <a class="eam-agw-kickoff" href="/allianz-gebetswoche/#gebetsabende">
+    <span class="eam-agw-badge">Auftaktabend</span>
+    <span class="eam-agw-kickoff-text">Montag, 11. Januar 2027 · Freiheitshalle – gemeinsam mit Revival Nights</span>
+    <span class="eam-agw-time-pill">Bereits um 18:30 Uhr</span>
+  </a>
+  <!-- PROGRAMMKACHELN -->
+  <div class="eam-agw-program">
+    <a class="eam-agw-card" href="/allianz-gebetswoche/#gebetsabende">
+      <div class="eam-agw-card-top">
+        <div class="eam-agw-icon olive"><i class="fa-solid fa-hands-praying" aria-hidden="true"></i></div>
+        <div>
+          <h3>Gebetsabende</h3>
+          <div class="eam-agw-card-date">Montag – Freitag · 19:00 Uhr</div>
+        </div>
+      </div>
+      <div class="eam-agw-card-description">Fünf Abende, fünf Orte und eine gemeinsame Gebetswoche. Wir kommen zusammen, um miteinander zu beten und Hoffnung zu teilen. Auftakt am Montag bereits um 18:30 Uhr.</div>
+      <div class="eam-agw-link">Termine und Orte ansehen →</div>
+    </a>
+    <a class="eam-agw-card" href="/allianz-gebetswoche/#spaziergaenge">
+      <div class="eam-agw-card-top">
+        <div class="eam-agw-icon blue"><i class="fa-solid fa-person-walking" aria-hidden="true"></i></div>
+        <div>
+          <h3>Gebetsspaziergänge</h3>
+          <div class="eam-agw-card-date">Samstag, 16. Januar · Vormittag</div>
+        </div>
+      </div>
+      <div class="eam-agw-card-description">Gemeinsam betend durch München gehen, unsere Stadt und ihre Menschen in den Blick nehmen und Anliegen vor Gott bringen.</div>
+      <div class="eam-agw-link">Mehr erfahren →</div>
+    </a>
+    <a class="eam-agw-card" href="/allianz-gebetswoche/#zoom-gebete">
+      <div class="eam-agw-card-top">
+        <div class="eam-agw-icon rust"><i class="fa-solid fa-video" aria-hidden="true"></i></div>
+        <div>
+          <h3>Zoom-Gebete</h3>
+          <div class="eam-agw-card-date">Montag – Freitag · 09:00 Uhr</div>
+        </div>
+      </div>
+      <div class="eam-agw-card-description">Gemeinsam online in den Tag starten, miteinander beten und die Anliegen unserer Stadt vor Gott bringen.</div>
+      <div class="eam-agw-link">Zugang und Informationen →</div>
+    </a>
+  </div>
+  <!-- BUTTON ZUR UNTERSEITE -->
+  <div class="eam-agw-bottom">
+    <a href="/allianz-gebetswoche/">Alle Informationen zur Gebetswoche →</a>
+  </div>
+  <div class="eam-agw-note">Änderungen im Programm sind möglich. Alle aktuellen Infos findest du auf der Seite zur Gebetswoche.</div>
+</section>
