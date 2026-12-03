@@ -263,6 +263,28 @@
   color: #c9672f;
   font-weight: 700;
 }
+/* HINWEIS-BOX (Gebetsspaziergänge, solange noch keine Gemeinden feststehen) */
+.eam-notice {
+  margin-top: 10px;
+  padding: 20px 22px;
+  text-align: center;
+  background: #fbf1dc;
+  border: 1px dashed #e0c58c;
+  border-radius: 10px;
+}
+.eam-notice-title {
+  color: #656c3d;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.eam-notice p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
 /* GEMEINDE-LISTE */
 .eam-community details {
   border-color: #dce5e8;
@@ -468,9 +490,14 @@
         <div class="eam-section-subtitle">Samstag, 16. Januar 2027 · Vormittag</div>
       </div>
     </div>
-    <p class="eam-section-intro">Gemeinsam betend durch München gehen, unsere Stadt und ihre Menschen in den Blick nehmen und Anliegen vor Gott bringen. Hier findest du die teilnehmenden Gemeinden und ihre jeweiligen Treffpunkte.</p>
+    <p class="eam-section-intro">Gemeinsam betend durch München gehen, unsere Stadt und ihre Menschen in den Blick nehmen und Anliegen vor Gott bringen.</p>
+    <div class="eam-notice">
+      <div class="eam-notice-title">Treffpunkte und Ablauf folgen</div>
+      <p>Die teilnehmenden Gemeinden und ihre Treffpunkte veröffentlichen wir hier, sobald sie feststehen. Schau gern bald wieder vorbei!</p>
+    </div>
+    <!-- SPÄTER, WENN GEMEINDEN FESTSTEHEN: den <div class="eam-notice">…</div> oben löschen und den Block unten aktivieren
+         (dazu diese beiden Hinweiszeilen und die Schlusszeile des Kommentars unter dem Block entfernen). Für jede Gemeinde einen <details>-Block kopieren.
     <div class="eam-accordion eam-community">
-      <!-- VORLAGE FÜR EINE GEMEINDE: den ganzen <details>-Block kopieren, wenn eine neue Gemeinde hinzukommt -->
       <details>
         <summary>Teilnehmende Gemeinde – Informationen folgen</summary>
         <div class="eam-detail">
@@ -482,7 +509,8 @@
         </div>
       </details>
     </div>
-    <p class="eam-zoom-info">Weitere teilnehmende Gemeinden und Informationen werden hier laufend ergänzt.</p>
+    -->
+
   </section>
   <!-- 3. ZOOM-GEBETE -->
   <section class="eam-section zoom" id="zoom-gebete">
