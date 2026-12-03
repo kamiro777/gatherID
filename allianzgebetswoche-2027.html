@@ -206,6 +206,63 @@
   color: var(--rust);
   font-weight: 700;
 }
+/* AUFTAKTABEND (hervorgehoben, Farben wie im Flyer) */
+.eam-accordion details.eam-highlight {
+  border: 2px solid #ecc067;
+  background: #fdf3dc;
+}
+.eam-accordion details.eam-highlight > summary {
+  background: #fbe8bd;
+  padding-top: 17px;
+  padding-bottom: 17px;
+}
+.eam-accordion details.eam-highlight > summary:hover {
+  background: #f8e0a6;
+}
+.eam-accordion details.eam-highlight[open] > summary {
+  background: #f8e0a6;
+}
+.eam-accordion details.eam-highlight > summary::after {
+  color: #c07a1c;
+}
+.eam-accordion details.eam-highlight .eam-detail {
+  border-top-color: #f0d9a4;
+}
+.eam-summary-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+.eam-badge {
+  display: inline-block;
+  background: #e3a43a;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 4px 14px 4px 14px;
+  transform: rotate(-2deg);
+  box-shadow: 0 1px 0 rgba(0,0,0,.08);
+}
+.eam-time-pill {
+  display: inline-block;
+  background: #c9672f;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 5px 13px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+.eam-detail .eam-time-highlight {
+  color: #c9672f;
+  font-weight: 700;
+}
 /* GEMEINDE-LISTE */
 .eam-community details {
   border-color: #dce5e8;
@@ -349,18 +406,18 @@
       <div class="eam-section-icon olive"><i class="fa-solid fa-hands-praying" aria-hidden="true"></i></div>
       <div>
         <h2>Gebetsabende</h2>
-        <div class="eam-section-subtitle">Montag – Freitag · jeweils 19:00 Uhr</div>
+        <div class="eam-section-subtitle">Montag – Freitag · jeweils 19:00 Uhr · Auftakt am Montag bereits um 18:30 Uhr</div>
       </div>
     </div>
     <p class="eam-section-intro">Fünf Abende, fünf Orte und eine gemeinsame Gebetswoche. Wir kommen zusammen, um miteinander zu beten und Hoffnung zu teilen. Klicke auf einen Termin, um weitere Informationen zu erhalten.</p>
     <div class="eam-accordion">
       <!-- MONTAG -->
-      <details>
-        <summary>Montag, 11. Januar 2027 – Freiheitshalle (mit Revival Nights)</summary>
+      <details class="eam-highlight">
+        <summary><span class="eam-summary-main"><span class="eam-badge">Auftaktabend</span><span>Montag, 11. Januar 2027 – Freiheitshalle (mit Revival Nights)</span><span class="eam-time-pill">Bereits um 18:30 Uhr</span></span></summary>
         <div class="eam-detail">
-          <p><strong>Beginn:</strong> 19:00 Uhr</p>
+          <p><strong>Beginn:</strong> <span class="eam-time-highlight">18:30 Uhr</span> (Auftaktabend – früher als an den anderen Abenden)</p>
           <p><strong>Veranstaltungsort:</strong> Freiheitshalle, München</p>
-          <p><strong>Besonderheit:</strong> Gemeinsamer Gebetsabend mit Revival Nights.</p>
+          <p><strong>Besonderheit:</strong> Auftaktabend der Gebetswoche – gemeinsam mit Revival Nights.</p>
           <p><strong>Adresse und weitere Hinweise:</strong> Weitere Informationen folgen.</p>
         </div>
       </details>
