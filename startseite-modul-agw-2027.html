@@ -200,6 +200,22 @@
 .eam-agw-bottom a:hover {
   background: var(--rust);
 }
+.eam-agw-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 14px;
+}
+.eam-agw-bottom a.eam-agw-flyer {
+  background: transparent;
+  color: var(--rust) !important;
+  border: 2px solid var(--rust);
+  padding: 9px 22px;
+}
+.eam-agw-bottom a.eam-agw-flyer:hover {
+  background: var(--rust);
+  color: #fff !important;
+}
 .eam-agw-note {
   text-align: center;
   color: #707070;
@@ -302,6 +318,8 @@
   <!-- BUTTON ZUR UNTERSEITE -->
   <div class="eam-agw-bottom">
     <a href="/allianzgebetswoche-2027/">Alle Informationen zur Gebetswoche →</a>
+    <!-- FLYER-URL-HIER-EINSETZEN durch die Adresse der PDF aus der Mediathek ersetzen -->
+    <a class="eam-agw-flyer" href="FLYER-URL-HIER-EINSETZEN" target="_blank" rel="noopener" download>Flyer herunterladen (PDF) ↓</a>
   </div>
   <div class="eam-agw-note">Änderungen im Programm sind möglich. Alle aktuellen Infos findest du auf der Seite zur Gebetswoche.</div>
 </section>
